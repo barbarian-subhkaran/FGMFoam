@@ -13,7 +13,7 @@ volScalarField S = symm(fvc::grad(U)) && dev(symm(fvc::grad(U)));
 const dimensionedScalar smallDim3("smallDim3",dimensionSet(0,2,-3,0,0,0,0),1.0E-20);
 volScalarField tauDelta = pow((magSqr(1.8)* turbulence->nut() * S + smallDim3)/magSqr(thermo.delta()),-1.0/3.0);
 
-volScalarField tau_turb = pow
+/*volScalarField tau_turb = pow
 (
     (magSqr(1.8)*turbulence->nut()*S + smallDim3)
     / magSqr(thermo.delta()),
@@ -23,7 +23,7 @@ volScalarField tau_turb = pow
 volScalarField tau_lam = sqr(thermo.delta()) / (thermo.dCC()/thermo.rho());
 
 // Choose between tauTurb and tauLam do dissipate YcV
-tauDelta = min(tau_turb, tau_lam);
+tauDelta = min(tau_turb, tau_lam);*/
 
 // Solve the Mixture Fraction Variance equation
 if (PDModel == "mixAvg")
