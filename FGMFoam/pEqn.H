@@ -4,7 +4,7 @@ if ((!mesh.steady() && !pimple.simpleRho()) || pimple.consistent())
 }
 
 //psi = thermo.psi();
-p = totalMass0/fvc::domainIntegrate(thermo.psi());
+//p = totalMass0/fvc::domainIntegrate(thermo.psi());
 
 // Thermodynamic density needs to be updated by psi*d(p) after the
 // pressure solution
