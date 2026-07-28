@@ -34,7 +34,7 @@ else if (PDModel == "Lewis")
 	  + fvm::div(phi, YcV)
 	  - fvm::laplacian(turbulence->muEff()/Sct, YcV)
 	  - 2.0*turbulence->mut()/Sct*magSqr(fvc::grad(Yc))
-	  + 24.0*rho*YcV/tauDelta
+	  + 2.0*rho*YcV/tauDelta
 	  //+ fvm::Sp(2.0*rho*thermo.C2(kSGS,T,thermo.delta())/betac,YcV)	 	  
 	  == 
 	  2.0*(thermo.sourceYcV()-Yc*omegaYc) 
