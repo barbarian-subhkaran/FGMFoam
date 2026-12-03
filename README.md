@@ -1,1 +1,1 @@
-+ReactingFoam_DNS
+# Turbulent FGM combustion model implementation including preferential (differential) diffusion and β-PDF turbulence–chemistry interaction closure. The repository also provides a step-by-step guide to generate FGM lookup tables for OpenFOAM-based LES/RANS reactive flow simulations.

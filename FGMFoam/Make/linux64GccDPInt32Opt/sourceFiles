@@ -1,0 +1,7 @@
+SOURCE = \
+FGMThermo.C \
+lookupFGM.C \
+scaleYc.C \
+FGMFoam.C \
+
+# sources
